@@ -57,5 +57,5 @@ My main stack today is Node.js, TypeScript, Java and Spring Boot. Outside of wor
 
 ## Personal projects
 
-- **[momentic.app](https://momentic.app)**: a scheduling platform for service businesses. Go on the backend, React and TypeScript on the frontend.
+- **[momentik.app](https://momentik.app)**: a scheduling platform for service businesses. Go on the backend, React and TypeScript on the frontend.
 - **RoboQuant**: an algorithmic trading platform that analyzes the market and executes orders. It includes AI chat assistants, deployed on Kubernetes, with their own tools, prompts and guardrails. I'm mainly responsible for the overall system architecture.
